@@ -1,4 +1,8 @@
 # Changelog
+## V1.1.8 2026-03-02
+### Security
+* Bump rollup from 4.50.2 to 4.59.0 (Security/Safety Feature: prevents path escape from output directory)
+
 ## V1.1.7 2026-02-12
 ### Security
 * Patch for CVE-2025-62522
